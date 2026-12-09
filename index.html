@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+
+        <h1>Calculator</h1>
+        
+
+        <form method="POST" action="/">
+
+            <input type="number" name="num1"
+                   placeholder="First Number"
+                   step="any" required>
+
+            <input type="number" name="num2"
+                   placeholder="Second Number"
+                   step="any" required>
+
+            <select name="operation">
+                <option value="add">Addition (+)</option>
+                <option value="square">Square</option>
+                <option value="subtract">Subtraction (-)</option>
+                <option value="multiply">Multiplication (*)</option>
+                <option value="divide">Division (/)</option>
+            </select>
+
+            <button type="submit">Calculate</button>
+
+        </form>
+
+        <div class="result">
+            Result: {{result}}
+        </div>
+
+        <a href="/">Clear</a>
+
+    </div>
+
+</body>
+</html>
